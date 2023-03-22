@@ -1,0 +1,1 @@
+1. Sports as a proportion of the total earnings
