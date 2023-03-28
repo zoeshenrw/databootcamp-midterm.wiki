@@ -1,13 +1,12 @@
 Welcome to the databootcamp-midterm wiki!
 
-HOW HAVE SPORTS CHANGED OVER TIME :
+Main Umbrella Theme: How Sports Have Changed Over Time By Earnings
 
-A. Earnings over time 
- A1.
- A2.
+Section: Nationality/Countrys (Nathan)
+1. 
 
-B.
+Section: Earnings Over Time (Zoe)
 
-C.
+Section: Individual Sports 
 
-D.
+Section: Player Progression
