@@ -10,3 +10,6 @@ Section: Earnings Over Time (Zoe)
 Section: Individual Sports (Jesse)
 
 Section: Player Progression (Andy)
+ is individual players earnings corr to overall industry
+ age and experience effect
+ does being ranked high effect subsequent earnings and how?
