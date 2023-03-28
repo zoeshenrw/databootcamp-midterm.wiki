@@ -13,3 +13,25 @@ Section: Player Progression (Andy)
  (1) is individual player's earnings corr to overall industry
  (2) age and experience effect
  (3) does being ranked high effect subsequent earnings and how?
+
+
+
+Data Cleaned:
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from plotnine import *
+import statsmodels.formula.api as smf
+df=pd.read_csv('Forbes Richest Atheletes (Forbes Richest Athletes 1990-2020).csv')
+df = df.rename(columns={'earnings ($ million)': 'earnings'})
+df = df.rename(columns=lambda x: x.replace(' ', '_'))
+
+df.loc[df['Sport'].str.contains('auto racing', case=False), 'Sport'] = 'NASCAR'
+df.loc[df['Sport'].str.contains('f1', case=False), 'Sport'] = 'f1'
+
+df.Sport=df.Sport.str.lower().replace('nba','basketball')
+
+df.columns = df.columns.str.lower()
+
+df.head()
