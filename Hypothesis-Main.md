@@ -1,6 +1,6 @@
 Welcome to the databootcamp-midterm wiki!
 
-HOW HAVE SPORTS CHANGED OVER TIME:
+HOW HAVE SPORTS CHANGED OVER TIME :
 
 A. Earnings over time 
  A1.
