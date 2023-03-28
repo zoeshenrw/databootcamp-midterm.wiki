@@ -7,6 +7,6 @@ Section: Nationality/Countrys (Nathan)
 
 Section: Earnings Over Time (Zoe)
 
-Section: Individual Sports 
+Section: Individual Sports (Jesse)
 
-Section: Player Progression
+Section: Player Progression (Andy)
