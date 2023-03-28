@@ -16,7 +16,7 @@ Section: Player Progression (Andy)
 
 
 
-Data Cleaned: IN 16 ON GITHUB 
+Data Cleaned: IN 16 ON GITHUB, also PERSON 53--JUST A BASEBALL PLAYER, edit to change
 
 import pandas as pd
 import numpy as np
