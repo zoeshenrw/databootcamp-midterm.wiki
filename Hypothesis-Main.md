@@ -6,8 +6,9 @@ Section: Nationality/Countrys (Nathan): (1) How the diversification of countries
 -- NOTE: Zoe has something similar
 
 Section: Earnings Over Time (Zoe) 
-1. how top-1 players' earnings changed over time (regression) --> increased; valid hypothesis
-2. average earnings (regression) --> increased; valid hypothesis, more valid than the first one
+1. average earnings (regression) --> increased; valid hypothesis
+2. how top-1 players' earnings changed over time (regression) --> increased; valid hypothesis, less valid than the first one
+3. growth rate of the top-1 player increase over time --> valid
 
 Section: Individual Sports (Jesse)
 
