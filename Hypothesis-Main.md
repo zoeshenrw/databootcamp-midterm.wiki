@@ -15,8 +15,7 @@ Section: Individual Sports (Jesse)
 Section: Industry and Player Progression (Andy)
 1. which industries have higher earnings, and is it significant
 2. do individual player's earnings correlate to overall industry trends
-3. does being ranked high affect subsequent earnings and how?
-
+3. does being ranked high affect subsequent earnings and how? (This question seems arbitrary, and theoratically dosen't make sense, feel free to suggest something else--Andy)
 
 
 Data Cleaned: IN 16 ON GITHUB, also PERSON 53(Deion Sanders)--JUST A BASEBALL PLAYER, edit to change
